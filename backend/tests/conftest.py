@@ -63,6 +63,6 @@ def client(clock):
 
 @pytest.fixture()
 def auth(client):
-    r = client.post("/api/v1/auth/register", json={"email": "milane@example.com", "password": "motdepasse123", "display_name": "Milane"})
+    r = client.post("/api/v1/auth/register", json={"email": "lecteur@example.com", "password": "motdepasse123", "display_name": "Lecteur"})
     assert r.status_code == 201, r.text
     return {"Authorization": f"Bearer {r.json()['access_token']}"}
